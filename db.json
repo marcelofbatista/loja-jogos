@@ -20,13 +20,6 @@
       "descricao": "Melhor de todos",
       "foto": "jogo3.PNG",
       "preco": 172
-    },
-    {
-      "produto": "teste",
-      "descricao": "teste produto",
-      "foto": "",
-      "preco": 99,
-      "id": 4
     }
   ]
 }
