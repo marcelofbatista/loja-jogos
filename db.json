@@ -1,7 +1,32 @@
 {
   "produtos": [
-    { "id": 1, "produto": "Jogo 1", "descricao": "Descrição do Jogo 1", "foto": "jogo1.PNG", "preco": 5000 },
-    { "id": 2, "produto": "Jogo 2", "descricao": "Descrição do Jogo 2", "foto": "jogo2.PNG", "preco": 5000 },
-    { "id": 3, "produto": "Jogo 3", "descricao": "Descrição do Jogo 3", "foto": "jogo3.PNG", "preco": 5000 }
+    {
+      "id": 1,
+      "produto": "Jogo 1",
+      "descricao": "Jogo do ano",
+      "foto": "jogo1.PNG",
+      "preco": 182
+    },
+    {
+      "id": 2,
+      "produto": "Jogo 2",
+      "descricao": "Jogo top de linha",
+      "foto": "jogo2.PNG",
+      "preco": 152
+    },
+    {
+      "id": 3,
+      "produto": "Jogo 3",
+      "descricao": "Melhor de todos",
+      "foto": "jogo3.PNG",
+      "preco": 172
+    },
+    {
+      "produto": "teste",
+      "descricao": "teste produto",
+      "foto": "",
+      "preco": 99,
+      "id": 4
+    }
   ]
 }

@@ -1,4 +1,4 @@
-.carousel-item img {
-  height: 360px;
-  object-fit: cover;
-}
+#section-vendidos h2 { margin: 20px 0; }
+.preco { color: #198754; font-weight: bold; font-size: 1.1rem; }
+.card-img-top { height: 220px; object-fit: cover; }
+.carousel-item img { height: 360px; object-fit: cover; }

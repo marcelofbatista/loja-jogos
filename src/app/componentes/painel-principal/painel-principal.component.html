@@ -1,3 +1,4 @@
+<!-- Carrossel -->
 <section class="container-fluid">
   <div id="carrossel" class="carousel slide" data-bs-ride="carousel">
     <div class="carousel-inner">
@@ -14,16 +15,17 @@
   </div>
 </section>
 
+<!-- Vitrine: cards vindos da API -->
 <section id="section-vendidos" class="container-fluid mt-4">
   <h2>OS MAIS VENDIDOS</h2>
   <div class="row">
-    <div class="col-md-4 mb-4" *ngFor="let jogo of jogos">
+    <div class="col-md-4 mb-4" *ngFor="let produto of produtos">
       <div class="card h-100">
-        <img [src]="jogo.foto" class="card-img-top" [alt]="jogo.titulo">
+        <img [src]="'img/' + produto.foto" class="card-img-top" [alt]="produto.produto">
         <div class="card-body">
-          <h5 class="card-title">{{ jogo.titulo }}</h5>
-          <p class="card-text">{{ jogo.descricao }}</p>
-          <p class="preco">R$ {{ jogo.preco }},00</p>
+          <h5 class="card-title">{{ produto.produto }}</h5>
+          <p class="card-text">{{ produto.descricao }}</p>
+          <p class="preco">R$ {{ produto.preco }},00</p>
           <a class="btn btn-primary" href="#">Comprar</a>
         </div>
       </div>

@@ -7,6 +7,9 @@ import { MenuComponent } from './componentes/menu/menu.component';
 import { RodapeComponent } from './componentes/rodape/rodape.component';
 import { PainelPrincipalComponent } from './componentes/painel-principal/painel-principal.component';
 import { LoginComponent } from './componentes/login/login.component';
+import { HttpClientModule } from '@angular/common/http';
+import { CadastroProdutoComponent } from './componentes/cadastro-produto/cadastro-produto.component';
+import { GestaoComponent } from './componentes/gestao/gestao.component';
 
 @NgModule({
   declarations: [
@@ -14,12 +17,15 @@ import { LoginComponent } from './componentes/login/login.component';
     MenuComponent,
     RodapeComponent,
     PainelPrincipalComponent,
-    LoginComponent
+    LoginComponent,
+    CadastroProdutoComponent,
+    GestaoComponent
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
-    FormsModule
+    FormsModule,
+    HttpClientModule
   ],
   providers: [],
   bootstrap: [AppComponent]
