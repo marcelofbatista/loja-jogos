@@ -1,1 +1,54 @@
-<p>login works!</p>
+<section class="container mt-4">
+  <h1 class="text-center">Login</h1>
+
+  <div class="d-flex justify-content-center">
+    <form style="width:100%; max-width:360px" (ngSubmit)="entrar()">
+      <p>
+        <label>Nome:</label>
+        <input [(ngModel)]="usuario" name="usuario" type="text" required
+               class="form-control" placeholder="Insira o seu usuário">
+      </p>
+      <p>
+        <label>Senha:</label>
+        <input [(ngModel)]="senha" name="senha" type="password" required
+               class="form-control" placeholder="Insira a sua senha">
+      </p>
+      <p>
+        <button type="submit" class="btn btn-primary">Login</button>
+      </p>
+    </form>
+  </div>
+
+  <div class="text-center mt-3">
+    <button class="btn btn-info" (click)="mostrarCadastro = !mostrarCadastro">
+      Não é cadastrado ainda? Cadastre-se
+    </button>
+  </div>
+
+  <div *ngIf="mostrarCadastro" class="mt-4">
+    <h1 class="text-center">Criar minha conta</h1>
+    <p class="text-center">Informe os seus dados abaixo.</p>
+    <div class="d-flex justify-content-center">
+      <form style="width:100%; max-width:360px" (ngSubmit)="cadastrar()">
+        <p>
+          <label>Usuário:</label>
+          <input [(ngModel)]="novoUsuario" name="novoUsuario" type="text" required
+                 class="form-control" placeholder="ex. nome de usuário">
+        </p>
+        <p>
+          <label>E-mail:</label>
+          <input [(ngModel)]="email" name="email" type="email" required
+                 class="form-control" placeholder="seu@email.com.br">
+        </p>
+        <p>
+          <label>Senha:</label>
+          <input [(ngModel)]="novaSenha" name="novaSenha" type="password" required
+                 class="form-control" placeholder="mínimo de 6 caracteres">
+        </p>
+        <p>
+          <button type="submit" class="btn btn-primary">Cadastrar</button>
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
