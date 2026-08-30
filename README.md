@@ -1,27 +1,44 @@
-# LojaJogos
+# LH Games — Loja de Jogos
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.21.
+E-commerce de jogos eletrônicos feito em Angular, com **vitrine** para o cliente e **área de gestão** de produtos para o administrador, consumindo uma **API REST**.
 
-## Development server
+Projeto da UC10 (Framework Front-End com Consumo de API) — Curso Programador Full-Stack / SENAI.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## Tecnologias
+- Angular 18
+- TypeScript
+- Bootstrap 5
+- JSON-server (API REST de desenvolvimento)
 
-## Code scaffolding
+## Funcionalidades
+- **Vitrine (home):** carrossel e listagem de produtos, consumindo a API.
+- **Gestão de produtos:** listar, cadastrar, editar e excluir (CRUD completo).
+- **Login:** tela de acesso.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Como rodar localmente
 
-## Build
+Pré-requisito: Node.js instalado.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+1. Instale as dependências:
+```bash
+   npm install
+```
+2. Em um terminal, suba a API (JSON-server):
+```bash
+   npx json-server --watch db.json
+```
+   A API roda em http://localhost:3000/produtos
+3. Em outro terminal, rode a aplicação:
+```bash
+   ng serve
+```
+4. Abra http://localhost:4200 no navegador.
 
-## Running unit tests
+## Rotas
+- `/painel-principal` — vitrine (home)
+- `/gestao` — administração de produtos (CRUD)
+- `/cadastro-produto` e `/cadastro-produto/:id` — formulário de cadastro/edição
+- `/login` — tela de login
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Autor
+Marcelo Ferreira Batista
