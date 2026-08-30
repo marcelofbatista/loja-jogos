@@ -1,1 +1,2 @@
-/* You can add global styles to this file, and also import other style files */
+.preco { color: #198754; font-weight: bold; font-size: 1.1rem; }
+.card-img-top { height: 220px; object-fit: cover; }
